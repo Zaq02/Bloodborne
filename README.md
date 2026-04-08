@@ -1,2 +1,2 @@
-# Bloodborne
-Building a website/portfolio/something based off of FromSoftware's Bloodborne
+# MonsterHunter
+Building a website or something we'll see where this goes
